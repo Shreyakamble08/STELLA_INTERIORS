@@ -1,0 +1,34 @@
+<header class="site-header" id="site-header">
+  <div class="header-inner mx-auto flex max-w-[1400px] items-center justify-between px-5 md:px-10">
+    <a href="index.html" class="logo relative z-[2]" aria-label="Stella Interiors, home"><b>STELLA</b><small>INTERIORS</small></a>
+
+    <nav class="hidden lg:block" aria-label="Primary">
+      <ul class="flex gap-11">
+        <li><a class="nav-link" data-nav="home" href="index.html">Home</a></li>
+        <li><a class="nav-link" data-nav="about" href="about.html">About</a></li>
+        <li><a class="nav-link" data-nav="projects" href="projects.html">Projects</a></li>
+        <li><a class="nav-link" data-nav="services" href="services.html">Services</a></li>
+        <li><a class="nav-link" data-nav="contact" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <a href="contact.html#inquiry" class="btn btn-primary !hidden lg:!inline-flex">Let’s Talk <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+
+    <!-- Mobile menu toggle: hamburger -> close (X) -->
+    <button type="button" class="menu-toggle round lg:!hidden" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+      <span class="menu-toggle__bar menu-toggle__bar--top"></span>
+      <span class="menu-toggle__bar menu-toggle__bar--bottom"></span>
+    </button>
+  </div>
+
+  <nav class="mobile-menu lg:hidden" id="mobile-menu" aria-label="Mobile">
+    <ul>
+      <li style="--i:0"><a class="m-link" data-nav="home" href="index.html">Home</a></li>
+      <li style="--i:1"><a class="m-link" data-nav="about" href="about.html">About</a></li>
+      <li style="--i:2"><a class="m-link" data-nav="projects" href="projects.html">Projects</a></li>
+      <li style="--i:3"><a class="m-link" data-nav="services" href="services.html">Services</a></li>
+      <li style="--i:4"><a class="m-link" data-nav="contact" href="contact.html">Contact</a></li>
+    </ul>
+    <a href="contact.html#inquiry" class="btn btn-primary mt-8 w-full">Let’s Talk <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+  </nav>
+</header>

@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stella Interiors | Spaces that feel like you</title>
+  <meta name="description"
+    content="Stella Interiors designs thoughtful, timeless interiors: residential, commercial, space planning and turnkey execution.">
+  <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) { var d = document.documentElement; d.classList.add('anim'); setTimeout(function () { if (!d.dataset.animReady) d.classList.remove('anim') }, 3000) }</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="site" data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="header-container"></div>
+
+  <main id="main">
+    <!-- Organic outline for the hero photograph -->
+    <svg width="0" height="0" class="absolute" aria-hidden="true">
+      <clipPath id="hero-shape" clipPathUnits="objectBoundingBox">
+        <path d="M1,0 H0.4 C0.17,0.03 0.02,0.2 0.015,0.45 C0.01,0.62 0,0.72 0.035,0.83 C0.07,0.95 0.15,1 0.28,1 H1 Z" />
+      </clipPath>
+    </svg>
+
+    <!-- HERO -->
+    <section class="relative flex flex-col pt-24 lg:block lg:h-[max(600px,84svh)] lg:max-h-[780px] lg:pt-0" data-hero
+      aria-label="Introduction">
+      <div class="leaf -left-14 top-28 hidden md:block w-40 lg:w-56 opacity-100" data-anim="left" data-delay="900"
+        aria-hidden="true">
+        <img src="assets/images/decor/decor1.png" alt="" class="w-full rotate-[35deg] brightness-110">
+      </div>
+      <div
+        class="relative z-10 mx-auto flex h-full max-w-[1400px] items-center px-6 pb-12 pt-6 md:px-10 lg:pb-0 lg:pt-16">
+        <div class="w-full lg:w-[42%] lg:pl-10">
+          <p class="eyebrow !text-[.66rem] before:!hidden" data-anim="fade" data-delay="100">Interior Design • Space
+            Planning • Styling</p>
+          <h1 class="display mt-5" data-anim="lines" data-delay="200">
+            <span class="line"><span>Spaces that</span></span>
+            <span class="line"><span>feel like <em>you.</em></span></span>
+          </h1>
+          <p class="lede mt-6 max-w-sm text-lg" data-anim="up" data-delay="600">Thoughtful. Timeless. Beautifully
+            designed interiors for modern living.</p>
+          <div class="mt-9 flex flex-wrap items-center gap-5" data-stagger="130">
+            <span data-anim="up" style="--delay:750ms"><a href="projects.html" class="btn btn-primary">Explore Our Work
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></span>
+            <button type="button" class="flex items-center gap-3 text-sm" data-tour-open data-anim="up"
+              data-delay="880">
+              <span class="round"><i class="fa-solid fa-play text-xs" aria-hidden="true"></i></span> Watch Studio Tour
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-media media" data-anim="fade">
+        <div class="absolute inset-0" data-parallax="-0.12">
+          <figure class="hero-slide is-active"><img data-img="heroLiving"
+              alt="Warm living room with a beige sofa and soft ambient lighting" fetchpriority="high"></figure>
+          <figure class="hero-slide"><img data-img="heroDetail"
+              alt="Living room with rich wood furniture and decor accents"></figure>
+          <figure class="hero-slide"><img data-img="heroPendant" alt="Living room with sculptural pendant lights">
+          </figure>
+        </div>
+        <div class="hero-shade"></div>
+        <div
+          class="on-dark absolute bottom-5 left-[14%] right-6 flex items-center gap-4 text-sm text-white lg:right-12">
+          <p><span class="text-xl" data-hero-current>01</span> / 03</p>
+          <span class="progress-track" aria-hidden="true"><i></i></span>
+          <button type="button" data-hero-pause class="h-9 w-9" aria-label="Pause slideshow"></button>
+          <button type="button" data-hero-next class="h-9 w-9" aria-label="Next slide"><i
+              class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+          <a href="#about" class="hidden items-center gap-3 sm:flex">Scroll <span class="scroll-cue"
+              aria-hidden="true"></span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="relative scroll-mt-20 px-4 py-12 md:px-8 lg:py-12">
+      <div class="leaf -right-12 top-6 hidden md:block" aria-hidden="true">
+        <img src="assets/images/decor/decor2.png" alt=""
+          class="-rotate-45 w-40 lg:w-52 opacity-100 brightness-125 contrast-125">
+      </div>
+      <img src="assets/images/decor/rings.svg" alt="" class="rings bottom-0 right-0">
+      <div class="mx-auto grid max-w-[1320px] items-center gap-10 lg:grid-cols-[1fr_.9fr_.55fr] lg:gap-10">
+        <div class="relative mx-auto w-full max-w-md">
+          <div class="fluted -left-8 bottom-[-1.25rem] top-14 w-28" aria-hidden="true" data-parallax="0.06"></div>
+          <div class="arch-full absolute -right-5 top-10 h-3/4 w-1/2 border border-olive/20" aria-hidden="true"></div>
+          <figure class="media arch-full relative aspect-[4/5]" data-anim="curtain"><img data-img="aboutDining"
+              alt="Elegant dining area with statement lighting" loading="lazy"></figure>
+          <div class="leaf -bottom-8 -left-8 !w-28" aria-hidden="true"><img src="assets/images/decor/decor2.png" alt="">
+          </div>
+        </div>
+        <div data-stagger="120">
+          <p class="eyebrow" data-anim="right">About Stella</p>
+          <h2 class="h2 mt-4" data-anim="right">Designing Dreams, Creating <em>Better Living.</em></h2>
+          <p class="lede mt-5" data-anim="right">At Stella Interiors, we believe that great design is more than
+            aesthetics. It is about how a space makes you feel. We craft elegant, functional and personalised spaces
+            that inspire everyday life.</p>
+          <p class="lede mt-4 text-base" data-anim="right">From the first sketch to the final styling, our studio
+            blends timeless materials with a quietly modern palette — so every room feels considered, calm, and
+            genuinely yours.</p>
+          <a href="about.html" class="btn btn-outline mt-7" data-anim="right">Our Story <i
+              class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+        <ul class="space-y-5 border-olive/20 lg:border-l lg:pl-8" data-stagger="160">
+          <li class="highlight flex items-center gap-4" data-anim="zoom"><span class="icon-disc"><i
+                class="fa-solid fa-house" aria-hidden="true"></i></span><span>Personalised<br>Design Solutions</span>
+          </li>
+          <li class="highlight flex items-center gap-4" data-anim="zoom"><span class="icon-disc"><i
+                class="fa-regular fa-gem" aria-hidden="true"></i></span><span>Premium Quality<br>&amp;
+              Craftsmanship</span></li>
+          <li class="highlight flex items-center gap-4" data-anim="zoom"><span class="icon-disc"><i
+                class="fa-regular fa-handshake" aria-hidden="true"></i></span><span>End-to-End<br>Execution</span></li>
+          <li class="highlight flex items-center gap-4" data-anim="zoom"><span class="icon-disc"><i
+                class="fa-regular fa-compass" aria-hidden="true"></i></span><span>Thoughtful<br>Space Planning</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS -->
+    <section class="border-t border-olive/10 px-4 py-8 md:px-6" aria-labelledby="portfolio-title">
+      <div class="mx-auto max-w-[1360px] -mt-4">
+        <div class="relative text-center">
+          <p class="eyebrow" data-anim="fade">Our Portfolio</p>
+          <h2 class="h2 mt-3" id="portfolio-title" data-anim="lines"><span class="line"><span>Inspired
+                Spaces,</span></span><span class="line"><span><em>Real Stories.</em></span></span></h2>
+          <a href="projects.html" class="btn btn-outline mt-6 lg:!absolute lg:bottom-3 lg:right-0">View All Projects <i
+              class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+        <ul class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4" data-stagger="150">
+          <li data-anim="up"><a href="projects.html?view=modern-residence" class="project-card aspect-[4/4.4]">
+              <span class="media" data-anim="curtain"><img data-img="projectResidence"
+                  alt="Modern Residence living room" loading="lazy"></span><span class="overlay"></span>
+              <span class="meta"><span><span class="block font-serif text-xl">Modern Residence</span><span
+                    class="text-xs uppercase">Pune</span></span><span class="go"><i class="fa-solid fa-arrow-right"
+                    aria-hidden="true"></i></span></span></a></li>
+          <li data-anim="up"><a href="projects.html?view=serene-retreat" class="project-card aspect-[4/4.4]">
+              <span class="media" data-anim="curtain"><img data-img="projectRetreat" alt="Serene Retreat bedroom"
+                  loading="lazy"></span><span class="overlay"></span>
+              <span class="meta"><span><span class="block font-serif text-xl">Serene Retreat</span><span
+                    class="text-xs uppercase">Mumbai</span></span><span class="go"><i class="fa-solid fa-arrow-right"
+                    aria-hidden="true"></i></span></span></a></li>
+          <li data-anim="up"><a href="projects.html?view=luxury-apartment" class="project-card aspect-[4/4.4]">
+              <span class="media" data-anim="curtain"><img data-img="projectApartment"
+                  alt="Luxury Apartment dining space" loading="lazy"></span><span class="overlay"></span>
+              <span class="meta"><span><span class="block font-serif text-xl">Luxury Apartment</span><span
+                    class="text-xs uppercase">Dubai</span></span><span class="go"><i class="fa-solid fa-arrow-right"
+                    aria-hidden="true"></i></span></span></a></li>
+          <li data-anim="up"><a href="projects.html?view=contemporary-home" class="project-card aspect-[4/4.4]">
+              <span class="media" data-anim="curtain"><img data-img="projectHome" alt="Contemporary Home living room"
+                  loading="lazy"></span><span class="overlay"></span>
+              <span class="meta"><span><span class="block font-serif text-xl">Contemporary Home</span><span
+                    class="text-xs uppercase">Navi Mumbai</span></span><span class="go"><i
+                    class="fa-solid fa-arrow-right" aria-hidden="true"></i></span></span></a></li>
+        </ul>
+        <p class="sample-note mt-4 text-center">Sample projects and stock photography, shown for layout.</p>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="relative px-4 py-8 md:px-6" aria-labelledby="services-title">
+      <div class="leaf -right-14 -top-10 hidden md:block" aria-hidden="true"></div>
+      <div
+        class="relative isolate overflow-hidden mx-auto grid max-w-[1360px] border border-olive/20 shadow-lg items-center gap-12 rounded-[56px] bg-beige px-6 py-12 md:px-12 lg:grid-cols-[.65fr_1fr] after:pointer-events-none after:absolute after:inset-0 after:z-0 after:rounded-[inherit] after:bg-[radial-gradient(circle_at_15%_20%,rgba(255,255,255,.85)_0,rgba(255,255,255,.5)_7%,rgba(255,255,255,0)_16%),radial-gradient(circle_at_75%_35%,rgba(217,198,165,.75)_0,rgba(217,198,165,.35)_6%,rgba(217,198,165,0)_14%),radial-gradient(circle_at_35%_80%,rgba(255,255,255,.7)_0,rgba(255,255,255,.35)_6%,rgba(255,255,255,0)_13%),radial-gradient(circle_at_90%_78%,rgba(76,74,39,.35)_0,rgba(76,74,39,.15)_5%,rgba(76,74,39,0)_12%),radial-gradient(circle_at_55%_10%,rgba(255,255,255,.75)_0,rgba(255,255,255,.4)_6%,rgba(255,255,255,0)_13%)]"
+        data-anim="zoom">
+        <div class="relative z-[1]">
+          <p class="eyebrow">Our Services</p>
+          <h2 class="h2 mt-4" id="services-title">Comprehensive Interior <em>Solutions.</em></h2>
+          <p class="lede mt-5 max-w-sm">From concept to completion, we offer end-to-end interior design services
+            tailored to your lifestyle.</p>
+          <a href="services.html" class="btn btn-outline mt-7">Explore Services <i class="fa-solid fa-arrow-right"
+              aria-hidden="true"></i></a>
+        </div>
+        <ul class="relative z-[1] grid grid-cols-2 gap-3 md:grid-cols-4" data-stagger="140">
+          <li data-anim="up"><a class="arch-card" href="services.html#residential"><i class="fa-solid fa-couch block"
+                aria-hidden="true"></i>Residential<br>Interiors</a></li>
+          <li data-anim="up"><a class="arch-card" href="services.html#commercial"><i
+                class="fa-regular fa-building block" aria-hidden="true"></i>Commercial<br>Spaces</a></li>
+          <li data-anim="up"><a class="arch-card" href="services.html#planning"><i
+                class="fa-solid fa-compass-drafting block" aria-hidden="true"></i>Space<br>Planning</a></li>
+          <li data-anim="up"><a class="arch-card" href="services.html#turnkey"><i class="fa-solid fa-paint-roller block"
+                aria-hidden="true"></i>Turnkey<br>Execution</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- WHY STELLA -->
+    <section class="relative py-6" aria-labelledby="why-title">
+      <img src="assets/images/decor/rings.svg" alt="" class="rings bottom-0 right-0">
+      <div class="mx-auto grid max-w-[1440px] items-center gap-12 pr-6 md:pr-10 lg:grid-cols-[.8fr_1fr_.45fr]">
+        <figure
+          class="media h-[460px] rounded-tr-[999px] rounded-tl-[40px] shadow-[0_24px_60px_-24px_rgba(76,74,39,.55)] lg:h-[540px] lg:rounded-tl-[999px] lg:[border-top-left-radius:200px] lg:shadow-[0_32px_80px_-28px_rgba(76,74,39,.6)]"
+          data-anim="wipe">
+          <img data-img="whyDetail" alt="Neutral sofa, cushions and pendant lights" loading="lazy">
+        </figure>
+        <div class="px-6 lg:px-0" data-stagger="100">
+          <p class="eyebrow" data-anim="up">Why Choose Stella</p>
+          <h2 class="h2 mt-4" id="why-title" data-anim="blur">A Studio that Cares About <em>Detail.</em></h2>
+          <p class="lede mt-5 max-w-md" data-anim="up">With a keen eye for design and a passion for perfection, we bring
+            spaces to life with elegance and ease.</p>
+          <p class="lede mt-3 max-w-md text-base" data-anim="up">Every project is led by a dedicated designer, built on
+            transparent timelines, and finished with the small details that make a room feel truly lived in.</p>
+          <ul class="tick-list mt-6 space-y-2">
+            <li data-anim="left"><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Timeless &amp; Elegant
+              Designs</li>
+            <li data-anim="left"><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Client-Centric Approach</li>
+            <li data-anim="left"><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Planned Project Delivery
+            </li>
+            <li data-anim="left"><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Transparent Pricing &amp;
+              Timelines</li>
+          </ul>
+          <a href="about.html#approach" class="btn btn-outline mt-8" data-anim="up">Know More <i
+              class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+        <div
+          class="rounded-[28px] border border-olive/15 bg-cream/60 p-6 shadow-[0_18px_40px_-22px_rgba(76,74,39,.3)] backdrop-blur-sm lg:rounded-none lg:border-0 lg:border-l lg:border-olive/30 lg:bg-transparent lg:p-0 lg:pl-10 lg:shadow-none lg:backdrop-blur-none">
+          <p class="text-sm text-mocha" data-anim="up">Trusted by homeowners and businesses across the region.</p>
+          <dl class="mt-5 flex flex-wrap gap-10 lg:flex-col lg:gap-9">
+            <div>
+              <dd class="font-serif text-5xl" data-count="100" data-suffix="+">100+</dd>
+              <dt class="mt-1 text-sm">Happy Clients</dt>
+            </div>
+            <div>
+              <dd class="font-serif text-5xl" data-count="50" data-suffix="+">50+</dd>
+              <dt class="mt-1 text-sm">Projects Completed</dt>
+            </div>
+            <div>
+              <dd class="font-serif text-5xl" data-count="5" data-suffix="+">5+</dd>
+              <dt class="mt-1 text-sm">Years of Excellence</dt>
+            </div>
+          </dl>
+          <p class="sample-note mt-5">Sample figures. Replace with verified numbers.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+<section class="border-t border-olive/10 px-6 py-6 md:px-10" aria-labelledby="clients-title">
+  <div class="mx-auto grid max-w-[1320px] items-center gap-5 lg:grid-cols-[1fr_1fr]">
+    <div data-testimonials data-anim="left">
+      <p class="eyebrow">Client Love</p>
+      <h2 class="h2 mt-2" id="clients-title">What Our Clients Say</h2>
+
+      <div class="quotes mt-3" aria-live="polite">
+        <figure class="quote soft border border-olive/15 bg-cream/70 p-4">
+          <i class="fa-solid fa-quote-left text-lg text-champagne" aria-hidden="true"></i>
+          <blockquote class="lede mt-1.5 text-sm">
+            “Stella Interiors transformed our home into a beautiful, functional space.
+            Their attention to detail and professionalism stood out.”
+          </blockquote>
+          <figcaption class="mt-3 flex items-center gap-3">
+            <span class="icon-disc !h-8 !w-8 font-serif text-sm">A</span>
+            <span>
+              <b class="block text-xs">Sample Client A</b>
+              <span class="sample-note">Placeholder testimonial · Mumbai</span>
+            </span>
+          </figcaption>
+        </figure>
+
+        <figure class="quote soft border border-olive/15 bg-cream/70 p-4">
+          <i class="fa-solid fa-quote-left text-lg text-champagne" aria-hidden="true"></i>
+          <blockquote class="lede mt-1.5 text-sm">
+            “They listened first. The layout now works the way we actually live, and
+            every corner feels considered.”
+          </blockquote>
+          <figcaption class="mt-3 flex items-center gap-3">
+            <span class="icon-disc !h-8 !w-8 font-serif text-sm">B</span>
+            <span>
+              <b class="block text-xs">Sample Client B</b>
+              <span class="sample-note">Placeholder testimonial · Pune</span>
+            </span>
+          </figcaption>
+        </figure>
+
+        <figure class="quote soft border border-olive/15 bg-cream/70 p-4">
+          <i class="fa-solid fa-quote-left text-lg text-champagne" aria-hidden="true"></i>
+          <blockquote class="lede mt-1.5 text-sm">
+            “Clear drawings, clear updates and a finished studio our visitors comment
+            on.”
+          </blockquote>
+          <figcaption class="mt-3 flex items-center gap-3">
+            <span class="icon-disc !h-8 !w-8 font-serif text-sm">C</span>
+            <span>
+              <b class="block text-xs">Sample Client C</b>
+              <span class="sample-note">Placeholder testimonial · Navi Mumbai</span>
+            </span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="mt-2 flex items-center gap-2.5">
+        <button type="button" class="round !h-8 !w-8" data-quote-prev aria-label="Previous testimonial">
+          <i class="fa-solid fa-arrow-left text-xs" aria-hidden="true"></i>
+        </button>
+        <button type="button" class="round !h-8 !w-8" data-quote-next aria-label="Next testimonial">
+          <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"></i>
+        </button>
+        <p class="ml-1 text-xs text-mocha">
+          <span data-quote-current>01</span> / 03
+        </p>
+      </div>
+    </div>
+
+    <figure class="media soft aspect-[5/3] max-h-[260px] w-full lg:max-h-[320px]" data-anim="wipe">
+      <img
+        data-img="clientRoom"
+        alt="Living room with green cushions and an indoor plant"
+        loading="lazy"
+      >
+    </figure>
+  </div>
+</section>
+
+    <!-- CONTACT CTA -->
+    <section class="px-3 md:px-5" aria-labelledby="cta-title">
+      <div class="cta-panel on-dark mx-auto max-w-[1400px] px-8 py-14 md:px-16 lg:pl-52" data-anim="up">
+        <img src="assets/images/decor/branch.svg" alt=""
+          class="pointer-events-none absolute -bottom-16 left-4 hidden md:block w-36 rotate-[22deg] opacity-40 brightness-[3]">
+        <div class="relative grid items-center gap-8 lg:grid-cols-[1fr_auto]">
+          <div>
+            <h2 class="h2" id="cta-title" data-anim="lines"><span class="line"><span>Let’s Create</span></span><span
+                class="line"><span>Something Beautiful Together.</span></span></h2>
+            <p class="mt-4 opacity-85">Get in touch for a consultation and turn your ideas into reality.</p>
+          </div>
+          <div class="lg:border-l lg:border-white/25 lg:px-16 lg:py-8"><a href="contact.html"
+              class="btn btn-light">Contact Us <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Studio tour -->
+    <dialog class="modal" id="tour-dialog" aria-label="Studio tour">
+      <div class="p-4">
+        <figure class="tour-slide">
+          <div class="media soft aspect-[16/10]"><img data-img="aboutStudio"
+              alt="Minimal living room with decorative shelves" loading="lazy"></div>
+          <figcaption class="mt-3 font-serif text-xl">Concept and mood</figcaption>
+        </figure>
+        <figure class="tour-slide" hidden>
+          <div class="media soft aspect-[16/10]"><img data-img="aboutShelf" alt="Beige sofa with shelves and a plant"
+              loading="lazy"></div>
+          <figcaption class="mt-3 font-serif text-xl">Materials and styling</figcaption>
+        </figure>
+        <figure class="tour-slide" hidden>
+          <div class="media soft aspect-[16/10]"><img data-img="aboutDining" alt="Finished dining area" loading="lazy">
+          </div>
+          <figcaption class="mt-3 font-serif text-xl">The finished space</figcaption>
+        </figure>
+        <div class="mt-4 flex items-center gap-3">
+          <button type="button" class="round" data-tour-prev aria-label="Previous photo"><i
+              class="fa-solid fa-arrow-left" aria-hidden="true"></i></button>
+          <button type="button" class="round" data-tour-next aria-label="Next photo"><i class="fa-solid fa-arrow-right"
+              aria-hidden="true"></i></button>
+          <span class="text-sm" data-tour-count></span>
+          <form method="dialog" class="ml-auto"><button class="btn btn-primary">Close</button></form>
+        </div>
+      </div>
+    </dialog>
+  </main>
+
+  <div id="footer-container"></div>
+  <script src="assets/js/images.js"></script>
+  <script src="assets/js/components.js"></script>
+  <script src="assets/js/animations.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
